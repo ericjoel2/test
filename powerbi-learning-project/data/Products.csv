@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,UnitCost,UnitPrice
+1,Gummy Bears,Gummies,0.6,1.99
+2,Sour Worms,Gummies,0.65,2.19
+3,Jelly Beans,Gummies,0.55,1.79
+4,Milk Chocolate Bar,Chocolate,0.8,2.49
+5,Dark Chocolate Bar,Chocolate,0.9,2.79
+6,Chocolate Truffle Box,Chocolate,2.5,6.99
+7,Rainbow Lollipop,Candy,0.3,1.29
+8,Candy Cane,Candy,0.25,0.99
+9,Bubble Gum Pack,Candy,0.4,1.49
+10,Cotton Candy Bag,Candy,0.7,2.29
+11,Vanilla Ice Cream Cup,Ice Cream,1.1,3.49
+12,Chocolate Ice Cream Cup,Ice Cream,1.15,3.49
+13,Strawberry Popsicle,Ice Cream,0.9,2.99
+14,Mint Choc Chip Cone,Ice Cream,1.2,3.79
+15,Mini Puzzle Toy,Toys,1.5,4.99
+16,Bouncy Ball,Toys,0.8,2.99
+17,Sticker Sheet,Toys,0.5,1.99
+18,Mystery Grab Bag,Toys,1.8,5.99
+19,Caramel Popcorn Bag,Snacks,1.0,3.29
+20,Cheese Crackers Pack,Snacks,0.75,2.49

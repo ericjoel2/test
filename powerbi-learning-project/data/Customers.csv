@@ -1,0 +1,51 @@
+CustomerID,CustomerName,AgeGroup,Gender,City,MembershipType
+1,Zoe Johnson,Adult (18-40),Female,Meadowbrook,Sweet Club Member
+2,Aria Clark,Kid (5-12),Female,  Lakeside ,None
+3,Ava Clark,Kid (5-12),Female,Meadowbrook,None
+4,Jack Smith,Kid (5-12),Female,Meadowbrook,Sweet Club Member
+5,Noah Johnson,Kid (5-12),Male,Springfield,None
+6,Harper Clark,Adult (18-40),female,Hillcrest,Sweet Club Member
+7,James Lewis,Adult (18-40),female,Meadowbrook,Sweet Club Member
+8,Owen Brown,Teen (13-17),Female,Hillcrest,None
+9,Sophia Garcia,Kid (5-12),Female,Lakeside,None
+10,Isabella Clark,Kid (5-12),Female,Meadowbrook,Sweet Club Member
+11,Jack Miller,Adult (18-40),male,Bayview,Sweet Club Member
+12,Sophia Wilson,Kid (5-12),Male,Meadowbrook,None
+13,Isabella Lewis,Adult (41+),Male,Lakeside,None
+14,Mia Smith,Teen (13-17),Female,Rivertown,None
+15,Charlotte Lewis,Adult (41+),Male,Lakeside,Sweet Club Member
+16,Noah Clark,Kid (5-12),Male,Meadowbrook,None
+17,Mason Garcia,Kid (5-12),Female,Lakeside,Sweet Club Member
+18,Daniel Brown,Adult (18-40),Female,Bayview,None
+19,Ava Lewis,Adult (41+),male,Hillcrest,Sweet Club Member
+20,Ethan Brown,Kid (5-12),Female,Rivertown,None
+21,Mia Clark,Kid (5-12),Female,Rivertown,None
+22,Daniel Davis,Adult (18-40),Female,Lakeside,None
+23,Leo Miller,Kid (5-12),Male,Lakeside,None
+24,Alex Brown,Kid (5-12),female,Springfield,Sweet Club Member
+25,Owen Miller,Kid (5-12),Female,Lakeside,None
+26,Sam Lewis,Kid (5-12),Male,Rivertown,None
+27,Benjamin Miller,Adult (18-40),Male,Hillcrest,Sweet Club Member
+28,Noah Smith,Kid (5-12),Male,Meadowbrook,None
+29,Harper Lee,Adult (41+),Male,Rivertown,None
+30,Owen Clark,Kid (5-12),Female,Springfield,None
+31,Lily Brown,Teen (13-17),Female,Hillcrest,None
+32,Charlotte Smith,Kid (5-12),Male,Bayview,Sweet Club Member
+33,Mason Clark,Kid (5-12),Male,Rivertown,Sweet Club Member
+34,Liam Miller,Adult (41+),Female,Springfield,None
+35,Evelyn Johnson,Kid (5-12),Female,Springfield,None
+36,Aria Lewis,Teen (13-17),Female,Lakeside,None
+37,Evelyn Miller,Kid (5-12),Male,Rivertown,None
+38,Zoe Garcia,Kid (5-12),Male,Bayview,Sweet Club Member
+39,Grace Johnson,Adult (41+),Female,Lakeside,Sweet Club Member
+40,Aria Brown,Adult (18-40),Male,Bayview,Sweet Club Member
+41,Jack Clark,Adult (18-40),Female,Meadowbrook,Sweet Club Member
+42,Emma Garcia,Kid (5-12),Female,Springfield,None
+43,Amelia Brown,Adult (18-40),Male,Lakeside,None
+44,Benjamin Garcia,Adult (41+),Female,Springfield,None
+45,Harper Clark,Adult (41+),male,  Lakeside ,Sweet Club Member
+46,Alex Smith,Kid (5-12),Male,Lakeside,None
+47,Sam Smith,Teen (13-17),Male,Rivertown,None
+48,Owen Davis,Adult (18-40),Female,Rivertown,Sweet Club Member
+49,Ava Lee,Adult (18-40),Male,Hillcrest,None
+50,Jack Johnson,Adult (18-40),Male,Springfield,None
